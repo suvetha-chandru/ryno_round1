@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+  --bg: #fafafc;
+  --surface: #ffffff;
+  --surface-2: #f3f4fa;
+  --border: rgba(30, 27, 75, 0.08);
+  --text: #14122b;
+  --text-muted: #5b5f7a;
+  --accent: #4f46e5;
+  --accent-contrast: #ffffff;
+  --accent-soft: #eef0ff;
+  --mint: #2ec4a0;
+  --mint-soft: #e3f8f2;
+  --warn: #b45309;
+  --warn-soft: #fef3e2;
+  --danger: #dc2626;
+  --good: #087a5e;
+  --chart-1: #4f46e5;
+  --chart-2: #2ec4a0;
+  --chart-3: #e9a64a;
+  --chart-4: #f472b6;
+  --chart-grid: rgba(30, 27, 75, 0.08);
+  --shadow: 0 1px 2px rgba(20, 18, 43, 0.04), 0 12px 32px rgba(79, 70, 229, 0.08);
+  --radius-sm: 14px;
+  --radius-md: 22px;
+  --radius-lg: 32px;
+  --nav-h: 82px;
+  --section-pad: clamp(1.25rem, 4dvh, 3.5rem);
+  --content-gap: clamp(0.75rem, 2dvh, 1.5rem);
+  --card-pad: clamp(0.9rem, 2dvh, 1.5rem);
+  --card-radius: 20px;
+  --font-size-h1: clamp(2rem, calc(1.2rem + 3.2vw + 1dvh), 4rem);
+  --font-size-h2: clamp(1.5rem, calc(1rem + 1.8vw + 0.8dvh), 2.5rem);
+  --font-size-body: clamp(0.9rem, calc(0.86rem + 0.25vw), 1.05rem);
+  --heading: 'Plus Jakarta Sans', sans-serif;
+  --body: 'Plus Jakarta Sans', sans-serif;
+  --mono: 'Plus Jakarta Sans', sans-serif;
+  --content: 1200px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0f1020;
+  --surface: #171832;
+  --surface-2: #1e2040;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #eef0ff;
+  --text-muted: #a3a8c7;
+  --accent: #8b93ff;
+  --accent-contrast: #0f1020;
+  --accent-soft: rgba(139, 147, 255, 0.14);
+  --mint: #4fd8b4;
+  --mint-soft: rgba(79, 216, 180, 0.14);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.14);
+  --danger: #f87171;
+  --good: #4fd8b4;
+  --chart-1: #8b93ff;
+  --chart-2: #4fd8b4;
+  --chart-3: #fbbf24;
+  --chart-4: #f472b6;
+  --chart-grid: rgba(255, 255, 255, 0.1);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 12px 32px rgba(0, 0, 0, 0.16);
+}
+
+@media (max-height: 760px) {
+  :root {
+    --section-pad: clamp(0.875rem, 2dvh, 1.5rem);
+    --content-gap: clamp(0.5rem, 1.25dvh, 0.75rem);
+    --card-pad: clamp(0.75rem, 1.5dvh, 1.125rem);
+  }
+}
+
+@media (min-height: 1000px) {
+  :root {
+    --section-pad: clamp(1.5rem, 4dvh, 4rem);
+    --content-gap: clamp(1rem, 2dvh, 1.75rem);
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FAFAFC" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1020" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="description"
+      content="Ryno Mobility concept: Bengaluru goods delivery, live operations and verified drivers."
+    />
+    <meta property="og:title" content="Ryno Mobility, a concept by Suve" />
+    <meta
+      property="og:description"
+      content="A responsive concept for on-demand goods delivery in Bengaluru."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Ryno Mobility, a concept by Suve" />
+    <meta
+      name="twitter:description"
+      content="A responsive concept for on-demand goods delivery in Bengaluru."
+    />
+    <title>Ryno Mobility, a concept by Suve</title>
+    <script>
+      ;(() => {
+        try {
+          const stored = localStorage.getItem('ryno-theme')
+          const theme = stored === 'dark' ? 'dark' : 'light'
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme = theme
+        } catch {
+          document.documentElement.dataset.theme = 'light'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
